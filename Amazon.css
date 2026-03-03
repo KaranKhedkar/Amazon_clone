@@ -1,0 +1,256 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+#navbar{
+    background-color:black ;
+    height: 60px;
+    padding-top: 10px;
+    color: white;
+    position: fixed;
+    width: 1980px;
+    z-index: 2;
+}
+a{
+    margin-left: 20px;
+    display: inline-block;
+    font-size: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(188, 188, 188);
+}
+span{
+    color: white;
+    font-size: 15px;
+    font-family:ember;
+}
+#amazonlogo{
+    height:25px;
+    width: 85px;
+    position: relative;
+    left: 30px;
+    top: 10px;
+}
+br{
+    display: inline-block;
+}
+#locationicon{
+    position: relative;
+    left: 100px;
+    top: 10px;
+}
+
+#Deliver{
+    position: relative;
+    left: 80px;
+    top: 10px;
+
+}
+
+
+#All{
+    position: relative;
+    left: 140px;
+    width: 40px;
+    height: 45px;
+    border-radius: 10%;
+    background-color: rgb(216, 217, 218);
+}
+#searchbar{
+    position: relative;
+    left: 140px;
+    width: 500px;
+    height: 42px ;
+}
+#glassicon{
+    position: relative;
+    left: 130px;
+    bottom: 1px;
+    display: inline-block;
+    height: 35px;
+    background-color: rgb(215, 178, 84);
+    width: 35px;
+    color: rgb(0, 0, 0);
+    padding-top: 10px;
+    padding-left: 5px;
+    border-radius: 10%;
+    font-size: 18px;
+}
+
+
+#account{
+    position: relative;
+    left: 180px;
+    top: 10px;
+}
+#order{
+    position: relative;
+    left: 200px;
+    top: 10px;
+}
+
+#carticon{
+    position: relative;
+    left: 250px;
+    font-size: 35px;
+    top: 10px;
+}
+#cart{
+    position: relative;
+    left: 225px;
+    top: 10px;
+}
+#Navsection{
+    background-color: #232F3E;
+    height: 40px;
+    position: fixed;
+    width: 1980px;
+    padding-top: 10px;
+    top: 70px;
+    z-index: 3;
+}
+#space{
+    height: 5px;
+}
+#Backgroundimg{
+    height: 350px;
+    background-color: aqua;
+    background-image: url(71Ie3JXGfVL._SX3000_.jpg);
+    background-size: cover;
+}
+#backimg{
+    background-color: white;
+    width: 1000px;
+    height: 30px;
+    font-size: 15px;
+    position: relative;
+    top: 300px;
+    left: 200px;
+    text-align: center;
+    padding-top: 10px;
+}
+#amazonin{
+    text-decoration: none;
+    color: rgb(84, 202, 235);
+    font-size: 15px;
+    position: relative;
+    right: 15px;
+    
+}
+#content{
+height: 860px;
+background-color: rgb(233, 232, 232);
+display: flex;
+justify-content: space-evenly;
+flex-wrap: wrap;
+padding-top: 20px;
+margin-bottom: -12px;
+
+
+}
+.cart{
+    height: 400px;
+    width: 310px;
+    background-color: white;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 15px;
+}
+.cartimg{
+    width: 280px;
+    height: 320px;
+    background-color: rgb(59, 59, 59);
+    position: relative;
+    left: 15px;
+    top: 30px;
+}
+#box1{
+    background-image: url(Honda-EM1-E-electric-scooter.jpg);
+    background-size: cover;
+}
+#box2{
+    background-image:url(Electronic-Goods.jpg);
+    background-size: cover;
+}
+#box3{
+    background-image: url(clothing-fashion-t-shirt-mockup-01-o.jpg);
+    background-size: cover;
+}
+#box4{
+    background-image: url(Living-room-comfort-curtains-family-fashion-furniture-garden-happiness-home-interior-landscape.jpg);
+    background-size: cover;
+}
+#box5{
+    background-image: url(minimalist-assortment-different-books_23-2148851078.jpg);
+    background-size: cover;
+    
+}
+#box6{
+    background-image: url(71yliZMICyL._SL1500_.jpg);
+    background-size: cover;
+}
+#box7{
+    background-image: url(57f7aa098280e84943da515d3da75b25.w2268.h1512.jpg);
+    background-size: cover;
+}
+#box8{
+    background-image: url(eeblog.jpg);
+    background-size: cover;
+}
+
+#foot{
+    color: white;
+    height: 40px;
+    background-color: rgb(51, 52, 69);
+    text-align: center;
+    padding-top: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+}
+#footer{
+    height: 250px;
+    background-color:#232F3E;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+    
+}
+.foot{
+    color: rgba(255, 255, 255, 0.65);
+    font-weight:lighter;
+    font-size: 14px;
+    width: 300px;
+    height: 200px;
+   
+
+}
+.foot:hover{
+    text-decoration: underline;
+    
+}
+hr{
+    color: rgb(183, 183, 184);
+}
+#last{
+    background-color:#232F3E;
+    height: 100px;
+    text-align: center;
+    
+}
+.nav{
+    animation: all 1s ease-in 0.25s ;
+} 
+
+
+.nav:hover{
+        font-size: 15px;
+        font-weight: bolder;
+        color: rgb(230, 232, 233);
+    }
+.cartimg{
+        border:4px solid white;
+    }
+.cartimg:hover{
+    border: 2px solid gold;
+    
+}
